@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medication Reminder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>💊 Medication Reminder</h2>
+
+    <form>
+        <label>Medication Name</label>
+        <input type="text" placeholder="e.g. Paracetamol">
+
+        <label>Dose Times</label>
+        <input type="time">
+        <input type="time">
+        <input type="time">
+
+        <label>Notes</label>
+        <textarea placeholder="After food, before sleep, etc."></textarea>
+
+        <button type="submit">Save Medication</button>
+    </form>
+
+    <div class="card">
+        <h3>Paracetamol</h3>
+        <div class="times">
+            <span>08:00</span>
+            <span>14:00</span>
+            <span>21:00</span>
+        </div>
+        <p>After food</p>
+    </div>
+
+</div>
+
+</body>
+</html>

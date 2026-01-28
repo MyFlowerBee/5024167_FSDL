@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medication Reminder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="medication.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💊 Medication Reminder</h1>
+
+    <form class="med-form">
+        <label for="medName">Medication Name</label>
+        <input type="text" id="medName" placeholder="e.g. Insulin">
+
+        <label>Category</label>
+        <select>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+            <option>Night</option>
+        </select>
+
+        <label>Dose Times</label>
+        <div class="time-inputs">
+            <input type="time">
+            <input type="time">
+            <input type="time">
+        </div>
+
+        <label for="notes">Notes</label>
+        <textarea id="notes" placeholder="After food, before sleep..."></textarea>
+
+        <button type="submit">Save Medication</button>
+    </form>
+
+    <!-- Categories -->
+    <div class="category">
+        <h2>🌞 Morning</h2>
+        <div class="card">
+            <h3>Insulin</h3>
+            <div class="times">
+                <span>08:00</span>
+            </div>
+            <p>After breakfast</p>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>🌤️ Afternoon</h2>
+        <div class="card">
+            <h3>Vitamin D</h3>
+            <div class="times">
+                <span>13:00</span>
+            </div>
+            <p>With lunch</p>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>🌙 Evening</h2>
+        <div class="card">
+            <h3>Melatonin</h3>
+            <div class="times">
+                <span>21:00</span>
+            </div>
+            <p>Before sleep</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
